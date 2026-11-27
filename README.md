@@ -5,5 +5,6 @@ This is a capstone for what I have been learning in a Windows Malware Developmen
 My variant utilizes GitHub as a major stage in the shellcode: Have seen this stage in the wild
 It uses some basic AV bypass 
 A Lot of work has to be done
+I added Fuck It's an EDR to go through and identify a possible EDR. I need to create a project file to orchestrate this.
 I also added some html for a UAC prompt, a possible collector for PrivEsc will be completed following the basic mechanics.
 Thank you to https://github.com/ytincodenito/PayloadStaging/blob/master/WebPayloadStaging/main.cpp for also adding inspiration/ borrowing your code for this stager.
