@@ -20,6 +20,24 @@ using namespace std::chrono;
 
 // Теперь о веселье
 
+int youknowwhat() {
+    int* ptrA = new int(42);
+    int* ptrB = new int(42);
+
+    // Opaque Predicate: Two separate heap allocations will never share the same address
+    if (ptrA == ptrB) {
+        std::cout << "Unreachable junk branch\n";
+    } else {
+        std::cout << "Actual execution path\n";
+    }
+
+    delete ptrA;
+    delete ptrB;
+    return 0;
+}
+//Opaque Predicates make static debugging much harder.
+
+
 int TickleMeElmo() {
     DWORD tick1;
     tick1 =GetTickCount();
