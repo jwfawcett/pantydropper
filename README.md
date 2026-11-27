@@ -1,4 +1,5 @@
 Hello,
+Technically this a loader but pantyloader does not seem as sexy!
 First off this is my Disclaimer: This is for legal research and red teaming only!!
 This is a capstone for what I have been learning in a Windows Malware Development Course and extra research.
 My variant utilizes GitHub as a major stage in the shellcode: Have seen this stage in the wild
