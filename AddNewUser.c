@@ -24,3 +24,4 @@ LPVOID lpReserved ) // Reserved
 }
 
 //use GCC to create as DLL Great for DLL Hijacking!
+//https://docs.microsoft.com/en-us/troubleshoot/windows-client/deployment/dynamic-link-library#the-dll-entry-point
